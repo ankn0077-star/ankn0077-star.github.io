@@ -3237,6 +3237,13 @@ html[data-studio-light="day"] .pity-meter.pity-ready .console-val {
   }
 }
 
+/* 未解锁：只留极淡的角色剪影，避免糊成一团 */
+.cab-card.is-locked .cab-art {
+  filter: grayscale(1) brightness(0.5) contrast(0.9) blur(7px);
+  opacity: 0.12;
+  transform: scale(1.14);
+}
+
 </style>
 </head>
 <body>
